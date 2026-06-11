@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controllers.Controller7182">
+   <children>
+      <Label alignment="CENTER" prefHeight="55.0" prefWidth="600.0" text="7182 - Метро">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" ellipsisString="" layoutY="44.0" prefHeight="89.0" prefWidth="600.0" text="Улаанбаатар хотод удахгүй метро байгуулагдаж метрогоор 1 удаа явах билетны үнэ 15 төгрөг, 5 удаа явах билетны үнэ 70 төгрөг, 10 удаа явах билетны үнэ 125 төгрөг, 20 удаа явах билетны үнэ 230 төгрөг, 60 удаа явах билетны үнэ 440 төгрөгний үнэтэй багцууд байхаар тогтоох юм байна. Хотын иргэд метрогоор N удаа зорчихоор төлөвлөж байгаа. Иргэний худалдан авах билетны нийт үнэ нь хамгийн бага байхаар N-ээс багагүй зорчихын тулд ямар багцын билетнээс хичнээнийг авахыг тооцоолох." textAlignment="CENTER" wrapText="true" />
+      
+      <Label layoutX="18.0" layoutY="173.0" prefHeight="33.0" prefWidth="76.0" text="Зорчих тоо:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      
+      <TextField fx:id="txtExample1" layoutX="97.0" layoutY="139.0" promptText="Жишээ 1" />
+      <TextField fx:id="txtExample2" layoutX="97.0" layoutY="177.0" promptText="Жишээ 2" />
+      <TextField fx:id="txtExample3" layoutX="97.0" layoutY="218.0" promptText="Жишээ 3" />
+      
+      <ChoiceBox fx:id="choiceBoxSelect" layoutX="266.0" layoutY="177.0" prefWidth="150.0" />
+      <Button fx:id="btnCalculate" layoutX="439.0" layoutY="177.0" mnemonicParsing="false" onAction="#onCalculateClick" text="Тооцоолох" />
+      
+      <Label layoutX="14.0" layoutY="290.0" prefHeight="33.0" prefWidth="186.0" text="Багцуудаас сонгох авах тоо:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      
+      <Label fx:id="lblResult" layoutX="200.0" layoutY="290.0" prefHeight="33.0" prefWidth="380.0" textFill="#27ae60">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
